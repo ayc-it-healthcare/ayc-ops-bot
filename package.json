@@ -1,0 +1,30 @@
+{
+  "name": "ayc-discord-bot",
+  "version": "1.0.0",
+  "description": "Server layout and automation bot for the AYC IT Healthcare Discord",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "setup": "node --env-file-if-exists=.env src/setup/index.js",
+    "invite-url": "node --env-file-if-exists=.env src/setup/invite-url.js",
+    "contracts:preview": "node src/setup/contracts-preview.js",
+    "interviews:reschedule": "node --env-file-if-exists=.env src/setup/interviews-reschedule.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1168.0",
+    "@aws-sdk/s3-request-presigner": "^3.1168.0",
+    "better-sqlite3": "^13.0.3",
+    "discord.js": "^14.27.0",
+    "imapflow": "^2.2.6",
+    "mailparser": "^3.9.36",
+    "node-cron": "^4.6.0",
+    "nodemailer": "^10.5.0",
+    "pdfkit": "^0.17.2",
+    "rss-parser": "^3.13.0"
+  }
+}

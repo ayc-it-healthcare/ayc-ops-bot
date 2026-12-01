@@ -1,0 +1,194 @@
+{
+  "guildId": "100000000000000001",
+  "roles": {
+    "owner": "100000000000000002",
+    "admin": "100000000000000003",
+    "leadership": "100000000000000004",
+    "hr": "100000000000000005",
+    "finance": "100000000000000006",
+    "compliance": "100000000000000007",
+    "eng": "100000000000000008",
+    "datasci": "100000000000000009",
+    "research": "100000000000000010",
+    "ops": "100000000000000011",
+    "sales": "100000000000000012",
+    "liaison": "100000000000000013",
+    "employee": "100000000000000014",
+    "contractor": "100000000000000015",
+    "pending": "100000000000000016"
+  },
+  "categories": {
+    "start": "100000000000000017",
+    "company": "100000000000000018",
+    "feeds": "100000000000000019",
+    "inboxes": "100000000000000020",
+    "payroll": "100000000000000021",
+    "hr": "100000000000000022",
+    "docs": "100000000000000023",
+    "eng": "100000000000000024",
+    "datasci": "100000000000000025",
+    "research": "100000000000000026",
+    "ops": "100000000000000027",
+    "sales": "100000000000000028",
+    "compliance": "100000000000000029",
+    "liaison": "100000000000000030",
+    "leadership": "100000000000000031",
+    "admin": "100000000000000032",
+    "voice": "100000000000000033"
+  },
+  "channels": {
+    "welcome": "100000000000000034",
+    "rules-and-policies": "100000000000000035",
+    "start-here": "100000000000000036",
+    "announcements": "100000000000000037",
+    "general": "100000000000000038",
+    "wins-and-shoutouts": "100000000000000039",
+    "events-calendar": "100000000000000040",
+    "off-topic": "100000000000000041",
+    "suggestions": "100000000000000042",
+    "tech-support": "100000000000000043",
+    "it-tickets": "100000000000000044",
+    "company-inbox": "100000000000000045",
+    "industry-news": "100000000000000046",
+    "drug-recalls": "100000000000000047",
+    "security-advisories": "100000000000000048",
+    "integrations": "100000000000000049",
+    "bot-status": "100000000000000050",
+    "inbox-morgan": "100000000000000051",
+    "inbox-riley": "100000000000000052",
+    "inbox-avery": "100000000000000053",
+    "inbox-jordan": "100000000000000054",
+    "payroll-announcements": "100000000000000055",
+    "finance-help": "100000000000000056",
+    "finance-team": "100000000000000057",
+    "payroll-processing": "100000000000000058",
+    "timesheets": "100000000000000059",
+    "taxes": "100000000000000060",
+    "invoices-billing": "100000000000000061",
+    "hr-help": "100000000000000062",
+    "time-off-requests": "100000000000000063",
+    "hr-team": "100000000000000064",
+    "onboarding-approvals": "100000000000000065",
+    "interviews": "100000000000000066",
+    "contract-signing": "100000000000000067",
+    "contracts-archive": "100000000000000068",
+    "employee-handbook": "100000000000000069",
+    "policies": "100000000000000070",
+    "templates": "100000000000000071",
+    "document-requests": "100000000000000072",
+    "eng-general": "100000000000000073",
+    "eng-inbox": "100000000000000074",
+    "meridian-app": "100000000000000075",
+    "pharmacy-integrations": "100000000000000076",
+    "eng-deployments": "100000000000000077",
+    "eng-incidents": "100000000000000078",
+    "eng-huddle": "100000000000000079",
+    "ds-general": "100000000000000080",
+    "ds-inbox": "100000000000000081",
+    "ds-delivery-analytics": "100000000000000082",
+    "ds-adherence": "100000000000000083",
+    "ds-datasets": "100000000000000084",
+    "ds-huddle": "100000000000000085",
+    "research-general": "100000000000000086",
+    "research-inbox": "100000000000000087",
+    "research-papers": "100000000000000088",
+    "research-projects": "100000000000000089",
+    "research-huddle": "100000000000000090",
+    "ops-general": "100000000000000091",
+    "dispatch": "100000000000000092",
+    "delivery-zones": "100000000000000093",
+    "partner-pharmacies": "100000000000000094",
+    "ops-scheduling": "100000000000000095",
+    "dispatch-voice": "100000000000000096",
+    "sales-general": "100000000000000097",
+    "partner-pipeline": "100000000000000098",
+    "marketing-content": "100000000000000099",
+    "website": "100000000000000100",
+    "social-media": "100000000000000101",
+    "sales-huddle": "100000000000000102",
+    "compliance-team": "100000000000000103",
+    "hipaa-and-policies": "100000000000000104",
+    "licenses-and-certifications": "100000000000000105",
+    "audits-and-risk": "100000000000000106",
+    "incident-reports": "100000000000000107",
+    "compliance-huddle": "100000000000000108",
+    "liaison-sync": "100000000000000109",
+    "eng-ds-bridge": "100000000000000110",
+    "eng-research-bridge": "100000000000000111",
+    "ds-research-bridge": "100000000000000112",
+    "handoff-log": "100000000000000113",
+    "leadership-chat": "100000000000000114",
+    "leadership-decisions": "100000000000000115",
+    "founder-agreements": "100000000000000116",
+    "leadership-room": "100000000000000117",
+    "audit-log": "100000000000000118",
+    "bot-logs": "100000000000000119",
+    "backups": "100000000000000120",
+    "all-hands": "100000000000000121",
+    "meeting-room-1": "100000000000000122",
+    "meeting-room-2": "100000000000000123",
+    "eng-weekly-updates": "100000000000000124"
+  },
+  "webhooks": {
+    "integrations": "100000000000000125",
+    "github": "100000000000000126",
+    "railway": "100000000000000127"
+  },
+  "automod": {
+    "sensitive-data": "100000000000000128"
+  },
+  "messages": {
+    "welcome": {
+      "channelId": "100000000000000034",
+      "messageId": "100000000000000129"
+    },
+    "rules": {
+      "channelId": "100000000000000035",
+      "messageId": "100000000000000130"
+    },
+    "start-here": {
+      "channelId": "100000000000000036",
+      "messageId": "100000000000000131"
+    },
+    "document-requests": {
+      "channelId": "100000000000000072",
+      "messageId": "100000000000000132"
+    },
+    "incident-reports": {
+      "channelId": "100000000000000107",
+      "messageId": "100000000000000133"
+    },
+    "employee-handbook": {
+      "channelId": "100000000000000069",
+      "messageId": "100000000000000134"
+    },
+    "policies": {
+      "channelId": "100000000000000070",
+      "messageId": "100000000000000135"
+    },
+    "templates": {
+      "channelId": "100000000000000071",
+      "messageId": "100000000000000136"
+    },
+    "dispatch": {
+      "channelId": "100000000000000092",
+      "messageId": "100000000000000137"
+    },
+    "contract-signing": {
+      "channelId": "100000000000000067",
+      "messageId": "100000000000000138"
+    },
+    "founder-agreements": {
+      "channelId": "100000000000000116",
+      "messageId": "100000000000000139"
+    },
+    "liaisons": {
+      "channelId": "100000000000000109",
+      "messageId": "100000000000000140"
+    },
+    "it-tickets": {
+      "channelId": "100000000000000044",
+      "messageId": "100000000000000141"
+    }
+  }
+}
